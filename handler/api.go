@@ -3,23 +3,14 @@ package handler
 import (
 	"encoding/json"
 	"fmt"
-	"golang-webprayer/models"
+	"golang-pray/models"
 	"io"
-	"log"
 	"net/http"
 	"net/url"
 	"os"
-
-	"github.com/joho/godotenv"
 )
 
 func Config() (apiKeyGeo, apiKeyPrayer, method, school, calendar string) {
-	// Load godotenv
-	if err := godotenv.Load(); err != nil {
-		log.Printf("Warning: .env file not found: %v\n", err)
-		return
-	}
-
 	// API configuration
 	apiKeyGeo = os.Getenv("GEO_API_KEY")
 	apiKeyPrayer = os.Getenv("API_KEY")

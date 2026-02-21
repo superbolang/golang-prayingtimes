@@ -1,7 +1,7 @@
 package handler
 
 import (
-	"golang-webprayer/models"
+	"golang-pray/models"
 	"html/template"
 	"net/http"
 )
