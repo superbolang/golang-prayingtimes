@@ -1,0 +1,23 @@
+{{template "header" .}}
+
+  <div class="search-container">
+    <form action="search" method="POST">
+      <input type="text" placeholder="Enter city name" name="city">
+    <button type="submit">Search</button>
+    </form>
+    
+  </div>
+
+  <div class="results">
+    <div class="prayer-time">City: {{.Result.City}}</div>
+    <div class="prayer-time">Display Name: {{.Result.Name}}</div>
+    <div class="prayer-time">Prayer Time For: {{.Result.Date}}</div>
+    <div class="prayer-time">Fajr: {{.Result.Fajr}}</div>
+    <div class="prayer-time">Dhuhur: {{.Result.Dhuhur}}</div>
+    <div class="prayer-time">Asr: {{.Result.Asr}}</div>
+    <div class="prayer-time">Maghrib: {{.Result.Maghrib}}</div>
+    <div class="prayer-time">Isha: {{.Result.Isha}}</div>
+    <div class="prayer-time">Imsak: {{.Result.Imsak}}</div>
+  </div>
+</body>
+</html>

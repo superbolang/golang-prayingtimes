@@ -1,0 +1,58 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url('../image/ramadhan.webp') no-repeat center center fixed;
+    background-size: cover;
+    color: #333;
+    text-align: center;
+    width: 100vw;
+  }
+
+  header {
+    padding: 20px;
+    background-color: rgba(212, 175, 55, 0.85); /* semi-transparent gold overlay */
+    color: white;
+  }
+
+  .search-container { margin: 20px auto; }
+
+  input[type="text"] {
+    padding: 10px;
+    width: 70%;
+    max-width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+
+  button {
+    padding: 10px 15px;
+    margin-left: 5px;
+    background-color: #d4af37;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background-color: #b7950b;
+  }
+
+  .results {
+    margin: 20px auto;
+    width: 90%;
+    max-width: 500px;
+    text-align: left;
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  .prayer-time {
+    background: white;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
