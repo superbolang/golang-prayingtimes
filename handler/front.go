@@ -30,7 +30,7 @@ func Search(w http.ResponseWriter, r *http.Request) {
 
 	// Extract data from the form
 	city := r.FormValue("city")
-	if city == ""{
+	if city == "" {
 		city = "Surabaya"
 	}
 
