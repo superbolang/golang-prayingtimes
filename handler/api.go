@@ -7,13 +7,14 @@ import (
 	"io"
 	"net/http"
 	"net/url"
-	"os"
+
+	"github.com/spf13/viper"
 )
 
 func Config() (apiKeyGeo, apiKeyPrayer, method, school, calendar string) {
 	// API configuration
-	apiKeyGeo = os.Getenv("GEO_API_KEY")
-	apiKeyPrayer = os.Getenv("API_KEY")
+	apiKeyGeo = viper.GetString("GEO_API_KEY")
+	apiKeyPrayer = viper.GetString("API_KEY")
 	method = "3"
 	school = "2"
 	calendar = "MATHEMATICAL"

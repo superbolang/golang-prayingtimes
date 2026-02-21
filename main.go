@@ -3,21 +3,23 @@ package main
 import (
 	"fmt"
 	"golang-pray/handler"
-	"log"
 	"net/http"
+	"os"
+	"strings"
 
-	"github.com/joho/godotenv"
+	"github.com/spf13/viper"
 )
 
-func init() {
-	// Try to load .env, but don't freak out if it's missing
-	err := godotenv.Load()
-	if err != nil {
-		log.Println("No .env file found; using system environment variables")
-	}
-}
-
 func main() {
+	// Env config
+	viper.AutomaticEnv()
+	viper.SetEnvKeyReplacer(strings.NewReplacer(".", "_"))
+
+	if _, err := os.Stat(".env"); err == nil {
+		viper.SetConfigFile(".env")
+		_ = viper.ReadInConfig()
+	}
+
 	// Mux
 	mux := http.NewServeMux()
 
